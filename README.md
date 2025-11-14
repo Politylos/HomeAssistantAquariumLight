@@ -1,5 +1,5 @@
 # Home Assistant Water Pump
-Within this Repo is code to allow a board to act as a IOT device to control aquarium light.
+Within this Repo is code to allow a ESP32-C3 board to act as a IOT device to control aquarium light.
 
 
 ## Features
@@ -22,6 +22,7 @@ Th schematic for the micro connections can be found in the supplied schematic in
 
 For the other external components used a list can be seen below:
 
+* [DC-DC Adjustable Step-down Module 5A 75W](https://core-electronics.com.au/dc-dc-adjustable-step-down-module-5a-75w.html)
 * [Aqua One Tropical StripGlo LED Reflector](https://aquaone.com.au/2015-04-16-04-47-04/reflectors-2/item/3999-59019)
 * [Dymax REX LED Freshwater](https://www.aquaticsupplies.com.au/products/dymax-rex-led-freshwater-planted-pink-white)
 
